@@ -1,6 +1,31 @@
 {
   "posts": [
     {
+      "id": 199,
+      "title": "Are GLP-1s the First Longevity Drugs? Inside Sinclair's Lab",
+      "slug": "posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html",
+      "path": "posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html",
+      "url": "posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html",
+      "date": "2026-11-29",
+      "category": "research",
+      "categoryLabel": "Research",
+      "description": "One diabetes drug sold $43.8 billion in nine months. Harvard geneticist David Sinclair says it is only the start. What is real, what is mouse data, and what to do today.",
+      "excerpt": "One diabetes drug sold $43.8 billion in nine months. Harvard geneticist David Sinclair says it is only the start. What is real, what is mouse data, and what to do today.",
+      "keywords": [
+        "glp-1 longevity",
+        "david sinclair aging research",
+        "epigenetic reprogramming",
+        "tirzepatide",
+        "semaglutide epigenetic age",
+        "longevity escape velocity",
+        "diabetes and aging india"
+      ],
+      "tags": [],
+      "image": "https://health.gheware.com/blog/assets/images/glp1-longevity-drugs-david-sinclair-aging-research-2026-hero.jpg",
+      "readTime": "14 min read",
+      "featured": false
+    },
+    {
       "id": 198,
       "title": "Eating Out with Diabetes: Navigating an Indian Menu",
       "slug": "posts/2026/11/eating-out-restaurants-diabetes-indian-menu-india-2026.html",

@@ -5,8 +5,17 @@
     <link>https://health.gheware.com/blog/</link>
     <description>Practical, evidence-based diabetes guides for Indian patients — nutrition, medication, CGM, HbA1c, complications, and seasonal care.</description>
     <language>en-IN</language>
-    <lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://health.gheware.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Are GLP-1s the First Longevity Drugs? Inside Sinclair's Lab</title>
+      <link>https://health.gheware.com/blog/posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html</link>
+      <guid>https://health.gheware.com/blog/posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html</guid>
+      <description>One diabetes drug sold $43.8 billion in nine months. Harvard geneticist David Sinclair says it is only the start. What is real, what is mouse data, and what to do today.</description>
+      <category>Research</category>
+      <author>rajesh@gheware.com (Rajesh Gheware)</author>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Eating Out with Diabetes: Navigating an Indian Menu</title>
       <link>https://health.gheware.com/blog/posts/2026/11/eating-out-restaurants-diabetes-indian-menu-india-2026.html</link>
@@ -447,15 +456,6 @@
       <category>Technology &amp; AI</category>
       <author>rajesh@gheware.com (Rajesh Gheware)</author>
       <pubDate>Sun, 26 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reverse Prediabetes Fast: India's Complete 2026 Guide</title>
-      <link>https://health.gheware.com/blog/posts/2026/04/reverse-prediabetes-fast-india-2026-guide.html</link>
-      <guid>https://health.gheware.com/blog/posts/2026/04/reverse-prediabetes-fast-india-2026-guide.html</guid>
-      <description>Reverse prediabetes fast in India: proven steps using ICMR guidelines, Indian diet swaps, and lifestyle changes. Lower your HbA1c naturally without medication.</description>
-      <category>Prediabetes Management</category>
-      <author>rajesh@gheware.com (Rajesh Gheware)</author>
-      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
