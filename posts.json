@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": 200,
+      "title": "Katori Portion Size: Sizing Indian Meals for Diabetes",
+      "slug": "posts/2026/12/katori-portion-size-diabetes-india-2026.html",
+      "path": "posts/2026/12/katori-portion-size-diabetes-india-2026.html",
+      "url": "posts/2026/12/katori-portion-size-diabetes-india-2026.html",
+      "date": "2026-12-23",
+      "category": "diabetes-management",
+      "categoryLabel": "Diabetes Management",
+      "description": "Learn how katori portion size shapes blood sugar in Indian meals — a simple three-katori method for rice, dal, sabzi and festival plates.",
+      "excerpt": "Learn how katori portion size shapes blood sugar in Indian meals — a simple three-katori method for rice, dal, sabzi and festival plates.",
+      "keywords": [],
+      "tags": [],
+      "image": "https://health.gheware.com/blog/images/katori-portion-size-diabetes-india-2026-og.jpg",
+      "readTime": "5 min read",
+      "featured": false
+    },
+    {
       "id": 199,
       "title": "Are GLP-1s the First Longevity Drugs? Inside Sinclair's Lab",
       "slug": "posts/2026/11/glp1-longevity-drugs-david-sinclair-aging-research-2026.html",
