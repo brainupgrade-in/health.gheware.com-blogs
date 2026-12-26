@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "id": 201,
+      "title": "How to Count the Carbs on an Indian Thali",
+      "slug": "posts/2026/12/carbs-in-indian-thali-how-to-count-india-2026.html",
+      "path": "posts/2026/12/carbs-in-indian-thali-how-to-count-india-2026.html",
+      "url": "posts/2026/12/carbs-in-indian-thali-how-to-count-india-2026.html",
+      "date": "2026-12-24",
+      "category": "diabetes-management",
+      "categoryLabel": "Diabetes Management",
+      "description": "Learn how to count carbs in an Indian thali — katoris, roti, rice, dal and curd — using a simple plate method that works at home, at work and at festivals.",
+      "excerpt": "Learn how to count carbs in an Indian thali — katoris, roti, rice, dal and curd — using a simple plate method that works at home, at work and at festivals.",
+      "keywords": [],
+      "tags": [],
+      "image": "https://health.gheware.com/blog/images/carbs-in-indian-thali-how-to-count-india-2026-og.jpg",
+      "readTime": "6 min read",
+      "featured": false
+    },
+    {
       "id": 200,
       "title": "Katori Portion Size: Sizing Indian Meals for Diabetes",
       "slug": "posts/2026/12/katori-portion-size-diabetes-india-2026.html",

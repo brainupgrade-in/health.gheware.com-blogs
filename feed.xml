@@ -5,8 +5,17 @@
     <link>https://health.gheware.com/blog/</link>
     <description>Practical, evidence-based diabetes guides for Indian patients — nutrition, medication, CGM, HbA1c, complications, and seasonal care.</description>
     <language>en-IN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://health.gheware.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Count the Carbs on an Indian Thali</title>
+      <link>https://health.gheware.com/blog/posts/2026/12/carbs-in-indian-thali-how-to-count-india-2026.html</link>
+      <guid>https://health.gheware.com/blog/posts/2026/12/carbs-in-indian-thali-how-to-count-india-2026.html</guid>
+      <description>Learn how to count carbs in an Indian thali — katoris, roti, rice, dal and curd — using a simple plate method that works at home, at work and at festivals.</description>
+      <category>Diabetes Management</category>
+      <author>rajesh@gheware.com (Rajesh Gheware)</author>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Katori Portion Size: Sizing Indian Meals for Diabetes</title>
       <link>https://health.gheware.com/blog/posts/2026/12/katori-portion-size-diabetes-india-2026.html</link>
@@ -447,15 +456,6 @@
       <category>Heart Health</category>
       <author>rajesh@gheware.com (Rajesh Gheware)</author>
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Semaglutide Generic in India: Complete Guide for Type 2 Diabetics (2026)</title>
-      <link>https://health.gheware.com/blog/posts/2026/04/semaglutide-generic-india-complete-guide-type-2-diabetes-2026.html</link>
-      <guid>https://health.gheware.com/blog/posts/2026/04/semaglutide-generic-india-complete-guide-type-2-diabetes-2026.html</guid>
-      <description>Semaglutide now generic in India 2026. Complete guide to Ozempic alternatives, pricing ₹800-1200, Lupin and Zydus options, side effects, and how to access for type 2 diabetes.</description>
-      <category>Medication &amp; Treatment</category>
-      <author>rajesh@gheware.com (Rajesh Gheware)</author>
-      <pubDate>Sun, 26 Apr 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
